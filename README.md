@@ -34,3 +34,9 @@ Module 4 Knowledge Check
 
 Module 5 Knowledge Check
 <img width="1920" height="992" alt="image" src="https://github.com/user-attachments/assets/79a39409-45c2-4195-8561-af925baa31eb" />
+
+Module 6 Knowledge Check
+<img width="1920" height="1080" alt="Module 6 Knowledge Check" src="https://github.com/user-attachments/assets/dddc63c0-19f6-4068-b19a-c6f3ad70c0da" />
+
+Lab 5 - Guided Lab: Facial Recognition
+<img width="1920" height="1080" alt="Lab 5 - Guided Lab Facial Recognition" src="https://github.com/user-attachments/assets/3efe4a1c-99e3-4921-a8fd-b39fdb2b6f6a" />
